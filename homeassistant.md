@@ -1,0 +1,2 @@
+[link](http://homeassistant.local)
+
